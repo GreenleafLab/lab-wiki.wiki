@@ -19,7 +19,7 @@ Host sherlock
     ControlPath ~/.ssh/%l%r@%h:%p
 ```
 
-The first three lines mean you can type `ssh sherlock` and it will act the same as if you typed `ssh [YOUR USERNAME@login.sherlock.stanford.edu`. The last three lines with the `Control` settings will save your running session to a file in your `~/.ssh` folder, and next time you type `ssh sherlock` it will reuse that existing connection and skip asking for a password. Once this saved connection expires you will have to retype your password -- to avoid dropping this connection I set my computer to turn off the display but not sleep automatically when it's plugged in.
+The first three lines mean you can type `ssh sherlock` and it will act the same as if you typed `ssh [YOUR USERNAME]@login.sherlock.stanford.edu`. The last three lines with the `Control` settings will save your running session to a file in your `~/.ssh` folder, and next time you type `ssh sherlock` it will reuse that existing connection and skip asking for a password. Once this saved connection expires you will have to retype your password -- to avoid dropping this connection I set my computer to turn off the display but not sleep automatically when it's plugged in.
 
 tl;dr now you only have to type in your password for `ssh sherlock` the first time, and all the later times will connect you automatically.
 
