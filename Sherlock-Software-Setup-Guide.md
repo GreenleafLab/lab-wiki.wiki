@@ -23,6 +23,8 @@ The first three lines mean you can type `ssh sherlock` and it will act the same 
 
 tl;dr now you only have to type in your password for `ssh sherlock` the first time, and all the later times will connect you automatically.
 
+**Bonus**: you can also use this alias in place of `user@login.sherlock.stanford.edu` when you are using other ssh-based commands such as `scp`, `sshfs`, and `rsync`
+
 ## The `~/.bashrc` file
 This guide will sometimes ask you to add a line to your `~/.bashrc` file. Your `bashrc` is a short bash script that is run every time you log in to a node on Sherlock. It usually holds configuration commands that load libraries or programs you want fast access to. You can edit your `bashrc` by running `nano ~/.bashrc` on sherlock. 
 
