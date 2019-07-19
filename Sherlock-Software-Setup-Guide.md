@@ -77,6 +77,11 @@ Handy `conda` commands:
 ## R Libraries
 Managing R libraries on Sherlock is pretty simple. The only problem I have run in to is that sometimes you will need to run `conda deactivate` before installing R packages, since otherwise they can get confused when they try to compile using half libraries from conda and half from Sherlock.
 
+First, create the directory you want to use to hold your R libraries:
+```
+mkdir $OAK/[YOUR USERNAME]/software/R
+```
+
 All we need to do is load a few modules using `ml`, and set a variable to point to where you want to install your R libraries (I suggest `$OAK/[YOUR USERNAME]/software/R`)
 
 ***Add the following lines to your `~/.bashrc`***
