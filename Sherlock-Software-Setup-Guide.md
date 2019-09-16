@@ -53,7 +53,7 @@ Conda is a general-purpose package manager, but you see it used most frequently 
 1. SSH into Sherlock
 2. Run `wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh`  
 (this is the link listed on the main [miniconda install page](https://docs.conda.io/en/latest/miniconda.html))
-3. When the installer prompts for an install location, set it to `/oak/stanford/groups/wjg/[YOUR_USERID]/software/miniconda3` or any other location of your choosing
+3. When the installer prompts for an install location, set it to `~/software/miniconda3` or any other location of your choosing
 4. Agree to have the installer modify your `.bashrc`, this will make it so conda is activated by default when you log in. (This is generally good, but I have found that some R packages won't install properly unless I run `conda deactivate` first) 
 5. Run `conda env update -f $PI_HOME/resources/software/base_conda_environment_v2.yml`. This will get you up and running quickly by installing some common python packages and bioinformatics tools to your base environment
 
@@ -79,10 +79,10 @@ Managing R libraries on Sherlock is pretty simple. The only problem I have run i
 
 First, create the directory you want to use to hold your R libraries:
 ```
-mkdir $OAK/[YOUR USERNAME]/software/R
+mkdir ~/software/R
 ```
 
-All we need to do is load a few modules using `ml`, and set a variable to point to where you want to install your R libraries (I suggest `$OAK/[YOUR USERNAME]/software/R`)
+All we need to do is load a few modules using `ml`, and set a variable to point to where you want to install your R libraries (I suggest `~/software/R`)
 
 ***Add the following lines to your `~/.bashrc`***
 ```bash
@@ -91,7 +91,7 @@ ml hdf5 gsl mariadb
 # Load rstudio, then reload R so we get version 3.5
 ml rstudio R
 # Set R library location
-export R_LIBS_USER=$OAK/[YOUR USERNAME]/software/R
+export R_LIBS_USER=~/software/R
 ```
 
 Then you can install R packages to your heart's content by running the `R` command from the terminal, then running `install.packages()` with the packages you want to install.
