@@ -88,8 +88,8 @@ All we need to do is load a few modules using `ml`, and set a variable to point 
 ```bash
 # Load libraries that some R libraries depend on
 ml hdf5 gsl mariadb 
-# Load rstudio, then reload R so we get version 3.5
-ml rstudio R
+# Load rstudio, then reload R so we get version 3.6
+ml rstudio R/3.6.1
 # Set R library location
 export R_LIBS_USER=~/software/R
 ```
