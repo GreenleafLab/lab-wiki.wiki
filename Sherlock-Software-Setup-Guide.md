@@ -55,7 +55,7 @@ Conda is a general-purpose package manager, but you see it used most frequently 
 (this is the link listed on the main [miniconda install page](https://docs.conda.io/en/latest/miniconda.html))
 3. When the installer prompts for an install location, set it to `~/software/miniconda3` or any other location of your choosing
 4. Agree to have the installer modify your `.bashrc`, this will make it so conda is activated by default when you log in. (This is generally good, but I have found that some R packages won't install properly unless I run `conda deactivate` first) 
-5. Run `conda env update -f $PI_HOME/resources/software/base_conda_environment_v2.yml`. This will get you up and running quickly by installing some common python packages and bioinformatics tools to your base environment
+5. (Optional) Run `conda env update -f $PI_HOME/resources/software/base_conda_environment_v2.yml`. This will get you up and running quickly by installing some common python packages and bioinformatics tools to your base environment. It might take a long time though, so you can also just install the packages you care about manually
 
 Handy `conda` commands:
 - Search for a package: `conda search [package-name]`
